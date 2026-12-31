@@ -1,0 +1,31 @@
+name: Aggiorna notizie GTA VI
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gta-news-refresh
+  cancel-in-progress: true
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Raccogli feed
+        run: python scripts/update_news.py
+      - name: Pubblica news.json
+        run: |
+          if git diff --quiet -- news.json; then
+            echo "Nessuna novità nei feed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.json
+          git commit -m "Aggiorna feed GTA VI"
+          git push
