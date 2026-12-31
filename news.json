@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:01:49.201833+00:00",
+  "updatedAt": "2026-12-31T18:54:24.637474+00:00",
   "sources": [
     {
       "name": "GTA6.how",
@@ -16,6 +16,15 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "Take-Two's DMCA takedown wipes out Vodka, an unofficial GTA 6 PC port, and its developer ends the project",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-vodka-pc-port-shuts-down/",
+      "published": "2026-12-31T17:00:00+00:00",
+      "category": "Rockstar e annunci",
+      "summary": "Take-Two's DMCA notice removed 2,441 GitHub repositories tied to Vodka, an unofficial GTA 6 PC project, and its developer shut the project down days later.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
     {
       "title": "GTA 6 Pet Sematary Easter Egg: How to Find and Complete It",
       "source": "GTABase",
@@ -545,15 +554,6 @@
       "published": "2026-11-12T17:00:00+00:00",
       "category": "News",
       "summary": "Microsoft confirms GTA 6 streams to Xbox One via Xbox Cloud Gaming from November 19, using Xbox Series S settings; players still have to own the game.",
-      "status": "Fonte indipendente — verifica l'articolo originale"
-    },
-    {
-      "title": "Take-Two tells investors Rockstar has finished GTA 6, and outlets report the game has gone gold",
-      "source": "GTA6.how",
-      "url": "https://gta6.how/news/gta-6-development-complete-take-two-earnings/",
-      "published": "2026-11-12T16:00:00+00:00",
-      "category": "Rockstar e annunci",
-      "summary": "Take-Two's Strauss Zelnick told investors on November 9, 2026 that Rockstar has finished GTA 6, and several outlets are reporting it as gone gold.",
       "status": "Fonte indipendente — verifica l'articolo originale"
     }
   ]
