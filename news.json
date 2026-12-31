@@ -1,19 +1,560 @@
 {
-  "updatedAt": "2026-12-31T10:31:15.491Z",
+  "updatedAt": "2026-12-31T10:32:45.874165+00:00",
   "sources": [
     {
       "name": "GTA6.how",
-      "url": "https://gta6.how/news/"
+      "url": "https://gta6.how/news/rss.xml"
     },
     {
       "name": "RockstarINTEL",
-      "url": "https://rockstarintel.com/"
+      "url": "https://rockstarintel.com/feed"
     },
     {
       "name": "GTABase",
-      "url": "https://www.gtabase.com/news/"
+      "url": "https://www.gtabase.com/news/?format=feed&type=rss"
     }
   ],
   "errors": [],
-  "items": []
+  "items": [
+    {
+      "title": "How To Pole Dance As Lucia In GTA VI",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/how-to-pole-dance-as-lucia-in-gta-vi/",
+      "published": "2026-12-30T11:09:31+00:00",
+      "category": "Veicoli",
+      "summary": "GTA VI players have discovered Lucia will pole dance for Jason. There&#8217;s a few small steps that seemingly help trigger it and we&#8217;ll be showing you how. In Grand Theft Auto VI, there are a lot of various randomly occurring relationship events. When these can popup will",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA VI’s Unreleased Reduce Vignetting Setting Shown in Action",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/gta-vis-unreleased-reduce-vignetting-setting-shown-in-action/",
+      "published": "2026-12-29T22:46:22+00:00",
+      "category": "Patch e aggiornamenti",
+      "summary": "Rockstar Games&#8217; unreleased “Reduce Vignetting” setting for GTA VI has now been shown in action. New footage shared online gives us a better look at how the option changes the game&#8217;s visuals. GTA community member Nima shared a video on X showing a working version of t",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Rockstar Response Revealed In Boobie Ike Lawsuit",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/rockstar-response-revealed-in-boobie-ike-lawsuit/",
+      "published": "2026-12-29T22:41:30+00:00",
+      "category": "Veicoli",
+      "summary": "New details have emerged in the lawsuit filed by actor George Anthony Richardson against Rockstar Games and Take-Two Interactive over the character Boobie Ike in Grand Theft Auto VI. According to the New York Post, Richardson signed two contracts with Take 2 Productions in June",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA VI Had a Ridiculous Christmas And Here’s How Many Copies It Sold",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/gta-vi-had-a-ridiculous-christmas-and-heres-how-many-copies-it-sold/",
+      "published": "2026-12-29T17:34:02+00:00",
+      "category": "Rockstar e annunci",
+      "summary": "GTA VI had a massive Christmas in terms of both player counts and copies sold. New data released by a couple of firms has shed light on spending and playing habits this Christmas. Let&#8217;s start by taking a look at revenue over the festive week. This data from Alinea Analytic",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Rockstar Updates GTA VI To Silently Nerf Gameplay Mechanic",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechanic/",
+      "published": "2026-12-29T16:57:50+00:00",
+      "category": "Patch e aggiornamenti",
+      "summary": "Rockstar Games have made secret changes to a core GTA VI system in a recent update without telling anyone. This is not the first time Rockstar have silently made some tweaks to how the game plays but this one will be not as positive compared to other we&#8217;ve reported on in p",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA VI Actor Suing Rockstar Over Main Character Appearance",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/gta-vi-actor-suing-rockstar-over-main-character-appearance/",
+      "published": "2026-12-29T15:14:12+00:00",
+      "category": "Veicoli",
+      "summary": "Rockstar Games is facing a lawsuit from an actor who claims the studio used his likeness for a character in Grand Theft Auto VI without his permission. The character in question is Boobie Ike, one of the game&#8217;s supporting characters in Vice City. According to TMZ, actor Ge",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "A Real-World Transit Agency Appears in GTA VI",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/a-real-world-transit-agency-appears-in-gta-vi/",
+      "published": "2026-12-29T15:08:59+00:00",
+      "category": "Rockstar e annunci",
+      "summary": "Rockstar Games is known for including plenty of real-world references in its games. However, one detail in GTA VI appears to have brought an actual public transportation agency into the conversation. As spotted by dataminer Tex2 on X, the Whiffler Bus in GTA VI features a real d",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Cut GTA VI Radio Songs List Revealed",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/cut-gta-vi-radio-songs-list-revealed/",
+      "published": "2026-12-29T14:28:57+00:00",
+      "category": "Rockstar e annunci",
+      "summary": "An extremely long list of cut songs from GTA VI have been discovered by dataminers. Hundreds of tracks from all of the in-game radio stations spanning so many genres have been found within a file that was part of the leaked XBOX build. We&#8217;ll be showing you the full list be",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Doctors Send Letter to Sam Houser Over GTA VI Hospital Violence",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/doctors-send-letter-to-sam-houser-over-gta-vi-hospital-violence/",
+      "published": "2026-12-29T10:06:52+00:00",
+      "category": "Veicoli",
+      "summary": "The American College of Emergency Physicians (ACEP), which represents 38,000 members, has called on Rockstar Games to remove depictions of violence against healthcare workers from Grand Theft Auto VI. The organisation sent an open letter to Rockstar president Sam Houser on Decem",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA 6: What to Do After Completing the Story",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/gta-6-what-to-do-after-completing-the-story",
+      "published": "2026-12-28T03:45:21+00:00",
+      "category": "Veicoli",
+      "summary": "GTA 6 has a lot to offer, and there is just too much to do. Even after spending a couple of hundred hours in the game, you may still have plenty of things left to discover. So, even if you have completed the main story, there are still plenty of reasons to keep playing instea",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA 6 Cartel Heist: How to Get the Perfect Heist and Save Nicole",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/gta-6-cartel-heist-perfect-heist-save-nicole",
+      "published": "2026-12-26T08:26:06+00:00",
+      "category": "Veicoli",
+      "summary": "GTA 6 has some of the best missions in the entire series. Some of the highlights include  Tourist Trap ,  Home Sweet Home , and  Discharge Time , the final missions of Chapter 1;  Breakfast Run  in Chapter 2; and the massive  Cartel Heist  at the end of Chapter 3. Chapter 4 a",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "8 Best Easter Eggs in GTA 6",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/8-best-easter-eggs-in-gta-6",
+      "published": "2026-12-26T07:47:13+00:00",
+      "category": "Veicoli",
+      "summary": "GTA 6 is full of Easter eggs, and there are probably more of them than in any other Grand Theft Auto game. The game has a plethora of hidden references, and I'm sure not all of them have been discovered yet. Many are tied to mysteries that can get pretty complicated, but that",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "How to Make the Best Getaway Car in GTA 6",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-make-the-best-getaway-car-in-gta-6",
+      "published": "2026-12-26T07:46:14+00:00",
+      "category": "Veicoli",
+      "summary": "Robberies are part of your daily life in GTA 6, and you'll often have to escape the police to complete them successfully. While there are ways to get away undetected and earn additional bonuses, that won't always be the case. You might mess up, and if your getaway vehicle isn",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "How to Register a Tank in GTA 6",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-register-a-tank-in-gta-6",
+      "published": "2026-12-25T14:00:53+00:00",
+      "category": "Veicoli",
+      "summary": "GTA 6 has tons of vehicles to play around with, and you can register your favorites to gain immediate access to them whenever you want.  Registering vehicles  aside, there's also a way to basically  own your own private jet  in the game. \n However, it's clear that players wan",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA 6: Things to Do Before the Final Mission of Chapter 5",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/things-to-do-before-the-final-mission-of-chapter-5-in-gta-6",
+      "published": "2026-12-24T10:58:17+00:00",
+      "category": "Veicoli",
+      "summary": "Unlike in other GTA games, there are plenty of things you can do in GTA 6 that influence the story you get. Usually, there aren't that many endings in a GTA game, but GTA 6 has several different ending variations. \n There is also a new feature that makes things even more inte",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA 6's Scarface Motel Room Easter Egg vs. GTA Vice City Apartment 3c Comparison",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/gta-6s-scarface-room-easter-egg-vs-gta-vice-city-comparison",
+      "published": "2026-12-18T21:24:32+00:00",
+      "category": "Veicoli",
+      "summary": "Both  GTA 6  and  GTA Vice City  have an  Easter egg  room referencing  Scarface's  infamous Sun Ray Motel scene. In the iconic 1983 film, Tony Montana and his friends visit the motel, eventually going up into a room for a drug meeting. Spoiler alert: a gruesome chainsaw dism",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "How to Make Jason & Lucia Thick in GTA 6 (Max Fat Tips)",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-make-jason-lucia-thick-in-gta-6-max-fat-tips",
+      "published": "2026-12-18T20:46:33+00:00",
+      "category": "Veicoli",
+      "summary": "GTA 6  has a Fat stat, which can be hard to raise due to the game not really having a tutorial for it. Overeating is obvious, but players must also take care not to exercise. That means avoiding  Strength and Cardio Training  if you want to raise Jason or Lucia's Fat stat.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Can You Get New Helmets and Gloves in GTA 6?",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/can-you-get-new-helmets-and-gloves-in-gta-6",
+      "published": "2026-12-18T18:14:43+00:00",
+      "category": "Veicoli",
+      "summary": "Helmets and gloves are an iconic part of fashion for some people, yet options are limited in   GTA 6  . There is currently no store that sells either apparel. Even the biker-ridden Ambrosia has no place that sells biker-themed helmets or gloves. However, both pieces of cloth",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Sideshow & Rockstar Games Are Teaming Up on an Exciting New GTA 6 Collaboration",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/sideshow-rockstar-games-are-teaming-up-on-an-exciting-new-gta-6-collaboration",
+      "published": "2026-12-18T14:18:52+00:00",
+      "category": "Veicoli",
+      "summary": "From a recent  Instagram post  by  Sideshow Collectibles  (simply known as  Sideshow ), one of the most famous and prestigious U.S. companies in the sector of high-end action figures, statues, and pop-culture-related collectibles, It seems that Rockstar Games and Sideshow are",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Best Side Missions in GTA 6",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/best-side-missions-in-gta-6",
+      "published": "2026-12-18T00:01:53+00:00",
+      "category": "Veicoli",
+      "summary": "GTA 6 is full of content to explore, and it's no secret that the game can easily last a hundred hours if you take your time without rushing through the main story. This is because of all the side content packed into GTA 6. \n Whether it be the  Strangers and Freaks activities",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Xbox reverses wrongful GTA 6 suspensions triggered by a profane Chapter 2 achievement",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-xbox-achievement-suspensions-fixed/",
+      "published": "2026-12-17T16:00:00+00:00",
+      "category": "Veicoli",
+      "summary": "Xbox wrongly suspended GTA 6 players after a Chapter 2 achievement with profanity auto-shared to their feed; Microsoft says it has issued a fix.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "How to Win the Thrillbilly Mud Club Races and Gold Medals in GTA 6",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-win-the-thrillbilly-mud-club-races-in-gta-6",
+      "published": "2026-12-16T21:00:56+00:00",
+      "category": "Veicoli",
+      "summary": "All six  Thrillbilly Mud Club  Races can be won with the same vehicle in  GTA 6 . However, there are two philosophies to keep in mind, depending on your playstyle: \n \n  Heavy Pickup Trucks:  You can easily bully your way around the competition by pushing them around at the c",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "How to Remove Tattoos in GTA 6 (All Tattoo Shop Locations)",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-remove-tattoos-in-gta-6-all-tattoo-shop-locations",
+      "published": "2026-12-16T18:38:22+00:00",
+      "category": "Veicoli",
+      "summary": "You can remove most tattoos in  GTA 6  at any Tattoo Shop. There are two ways to do so: \n \n Use the Remove Tattoo feature \n Buy another tattoo to cover up the old ink \n \n Neither option is free. Have some money on your protagonist or in their  BuckMe account  before you plan",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "How to Find and Complete the SAW Easter Egg in GTA 6",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-find-and-complete-the-saw-easter-egg-in-gta-6",
+      "published": "2026-12-16T18:31:27+00:00",
+      "category": "Veicoli",
+      "summary": "There are plenty of Easter eggs in GTA 6, and pretty much all of them are fun to discover.  One such Easter egg is related to the horror movie franchise Saw , and it is a particularly disturbing one. This hidden encounter puts you in the middle of a deadly survival game on a",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Where to Get the Manure Truck Sprayer in GTA 6 for Easy Robbery Exploit",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/where-to-get-manure-truck-sprayer-in-gta-6",
+      "published": "2026-12-15T23:08:31+00:00",
+      "category": "Veicoli",
+      "summary": "A Manure Truck can be picked up by  a tractor  in  GTA 6 , then have its contents sprayed on anything you like. The Manure Truck part spawns in a few locations, but the best one is  north of Belville  in Leonard County. It's right next to a tractor, meaning you don't even ha",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "How to Find the GTA 6 Jet Ski Dog",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-find-the-gta-6-jet-ski-dog",
+      "published": "2026-12-15T19:13:32+00:00",
+      "category": "Veicoli",
+      "summary": "GTA 6 is arguably one of the most interactive and ambitious games in the history of gaming. Due to this, there are many different activities, hidden encounters, and Easter eggs to discover. There are plenty of fun parts of the game, and one of them involves the Ski Dog, also",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "How to Easily Get $2 Million in GTA 6's BuckMe Family Savings Account",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-get-2-million-in-gta-6s-buckme-family-savings-account-easily",
+      "published": "2026-12-15T18:25:37+00:00",
+      "category": "Veicoli",
+      "summary": "If you want to get the best ending in  GTA 6 , you need to get $2 million in the BuckMe Family Savings Account. You don't have to worry about unlocking the  higher tiers of BuckMe , as just progressing through the main story is enough to unlock the $2 million threshold. From",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "How to Get the Jurassic Park Vehicles in GTA 6",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-get-the-jurassic-park-vehicles-in-gta-6",
+      "published": "2026-12-15T07:56:56+00:00",
+      "category": "Veicoli",
+      "summary": "GTA 6 features a number of nods to iconic entertainment properties. In particular, Rockstar Games has paid homage to various movies through in-game references. These references  include Dexter , Rockstar Games characters like  Arthur Morgan , and even  real-life figures like",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "How to Get a Free Private Jet in GTA 6",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-get-a-free-private-jet-in-gta-6",
+      "published": "2026-12-14T23:29:49+00:00",
+      "category": "Veicoli",
+      "summary": "GTA 6's open world is so impressive that simply moving from one point to another can be quite enjoyable on its own. You can also find a number of  fast cars  to traverse the world, including  Paul Walker's vehicle  from the Fast &amp; the Furious films. \n If you wish to try o",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "How to Win Races More Often in GTA 6",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-win-races-more-often-in-gta-6",
+      "published": "2026-12-14T22:35:23+00:00",
+      "category": "Veicoli",
+      "summary": "GTA 6 has plenty of activities to partake in, and among them,  racing  is one of the most popular. Because driving makes up a huge portion of the overall gameplay in any Grand Theft Auto title, GTA 6's driving mechanics are more refined than those of any entry in the series.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "How to Get All Gold Medals in GTA 6's Rodgers Ranch & Shooting Range",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-get-all-gold-medals-in-gta-6s-rodgers-ranch-shooting-range",
+      "published": "2026-12-14T21:22:12+00:00",
+      "category": "Veicoli",
+      "summary": "The Rodgers Ranch &amp; Shooting Range has a fairly difficult Gold Medal challenge in  GTA 6 . You need to get every Gold Medal here and at the Griffin Shooting Range for  100% Completion , as getting all 42 Gold Medals adds 1% to that progress. The Rodgers Ranch has 24 Gold",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Best Strangers and Freaks Missions in GTA 6",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/best-strangers-and-freaks-missions-in-gta-6",
+      "published": "2026-12-14T20:33:55+00:00",
+      "category": "Veicoli",
+      "summary": "Strangers and Freaks are a big part of GTA 6, and they were largely present in GTA 5, too. However, while the missions in GTA 5 were pretty good, they weren't always as interactive or involved. GTA 6 takes things a step further by introducing proper storylines, unusual charac",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "How to Get Non-Lethal Weapons in GTA 6 (Melee & Ranged Weapon Options)",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-get-non-lethal-weapons-in-gta-6-melee-ranged-weapon-options",
+      "published": "2026-12-14T18:25:10+00:00",
+      "category": "Veicoli",
+      "summary": "GTA 6  doesn't have too many  non-lethal weapons  available. That said, you still have some available to you in both melee and ranged options. For melee weapons, anything that looks like it does blunt damage (your fists, a Baton, Baseball Bat, etc.) can be non-lethal. Howev",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA 6 on PC: vodka adds experimental Radeon support as MiniXS fixes missing characters",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-pc-port-tracker-vodka-minixs/",
+      "published": "2026-12-14T04:08:00+00:00",
+      "category": "Patch e aggiornamenti",
+      "summary": "Compare GTA 6 PC project updates with PortWatch’s results. See what changed on Radeon, which visual bug MiniXS fixed and what remains untested.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Justice releases GTA VI’s 51-track score, including “My Only Vice” with The Weeknd",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-justice-original-score-out-now/",
+      "published": "2026-12-14T04:04:15+00:00",
+      "category": "Rockstar e annunci",
+      "summary": "Justice’s GTA VI score arrived December 11. Find the 51-track digital release, hear the opening-credits song and compare the CD, vinyl and iTunes editions.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA VI wins Game of the Year as Manni L. Perez takes Best Performance",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-the-game-awards-2026-winners/",
+      "published": "2026-12-14T04:04:14+00:00",
+      "category": "News",
+      "summary": "GTA VI won eight prizes at The Game Awards, including Game of the Year, Best Performance for Manni L. Perez as Lucia and the Players’ Voice vote.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA 6 arrives on Samsung smart TVs with Xbox save syncing",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-samsung-tv-xbox-cloud/",
+      "published": "2026-12-14T04:04:00+00:00",
+      "category": "News",
+      "summary": "Xbox owners can stream GTA 6 on select Samsung TVs without a console. See which TVs qualify, how saves transfer and when you need cloud playtime.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA 6’s December 8 update improves autosaves and fixes three mission blockers",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-december-8-update-autosave-fixes/",
+      "published": "2026-12-14T04:03:00+00:00",
+      "category": "Veicoli",
+      "summary": "Rockstar’s GTA 6 patch notes cover autosaves, a crash in Fully Catered and a Power Play photo bug. See what changed on PS5 and Xbox Series X|S.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Rockstar adds Vice City Manatees gear and a folded Leonida map to its GTA VI collection",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-december-merchandise/",
+      "published": "2026-12-14T04:02:00+00:00",
+      "category": "Mappe e luoghi",
+      "summary": "Rockstar’s December GTA VI collection adds Vice City Manatees jerseys, a double-sided map and Macca gifts. Check the US, EU, UK and Canada order dates.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Things to Do Before the Last Mission of Chapter 4 in GTA 6",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/things-to-do-before-the-last-mission-of-chapter-4-in-gta-6",
+      "published": "2026-12-12T16:52:42+00:00",
+      "category": "Veicoli",
+      "summary": "There are many side missions in GTA 6, and a lot of them are tied to specific chapters. Some are actually so good that it would be a shame to miss them. We already have guides on things to do before the last missions of  Chapter 1 ,  Chapter 2 , and  Chapter 3 . So, here we w",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "How to Not Set Off Dye Packs in GTA 6 for Moneymaking",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-not-set-off-dye-packs-in-gta-6-for-moneymaking",
+      "published": "2026-12-11T22:13:25+00:00",
+      "category": "Veicoli",
+      "summary": "You won't be able to prevent dye packs from exploding in  GTA 6  until you complete the mission,  Credit Check . This mission is available in Chapter 3 and is a mandatory mission, so you cannot miss it. However, it's only available about halfway through Chapter 3, meaning yo",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Can You Refuel Boats, Planes, and Helicopters in GTA 6?",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/can-you-refuel-boats-planes-and-helicopters-in-gta-6",
+      "published": "2026-12-11T21:28:14+00:00",
+      "category": "Veicoli",
+      "summary": "Although there are stations in  GTA 6  that look like you can refuel boats, planes, and helicopters there, you sadly cannot refuel these  vehicles  at any location. At least, not in a traditional sense, as the only method involves reloading a file. Similarly, there is no way",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "How to Not Kill People and Dogs in GTA 6 for Professional Playthroughs",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-not-kill-people-and-dogs-in-gta-6-for-professional-playthroughs",
+      "published": "2026-12-11T18:16:27+00:00",
+      "category": "Veicoli",
+      "summary": "If you want both Jason and Lucia to have a Professional  Criminal Profile  in  GTA 6 , then avoiding unnecessary murders is necessary. That means learning how not to kill people and dogs, even if they are potentially hostile to you. Likewise, some gamers may wish to avoid kil",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA 6 Secures Game of the Year At TGA 2026 With Near Sweep",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/gta-6-wins-game-of-the-year-with-a-nearly-full-sweep-at-game-awards-2026",
+      "published": "2026-12-11T03:19:15+00:00",
+      "category": "Veicoli",
+      "summary": "GTA was  nominated across multiple categories  at The Game Awards 2026 even before it was released. Going into the show, many had extremely high expectations of the title, and much like fans thought, GTA 6 nearly swept the show, winning across almost every single category it",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "All Red Dead Redemption 2 References in GTA 6",
+      "source": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/articles/all-red-dead-redemption-2-references-in-gta-6",
+      "published": "2026-12-10T22:09:03+00:00",
+      "category": "Veicoli",
+      "summary": "Red Dead Redemption 2  is arguably one of the greatest games ever released and one of the finest works from Rockstar Games. The game was truly ahead of its time, and Rockstar has taken a lot of inspiration from it to make the GTA 6 experience even better. But that's not all.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Ten new GTA 6 takedown notices cover about 3,000 GitHub repositories",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-github-takedowns-december-3/",
+      "published": "2026-12-04T06:19:00+00:00",
+      "category": "Rockstar e annunci",
+      "summary": "GitHub posted ten more Take-Two notices covering GTA 6 PC projects and their forks. Read which projects were affected and what Take-Two said about PC.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA 6's second post-launch patch fixes stuck weather and an Xbox Series X|S framerate bug",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-patch-weather-framerate-fix/",
+      "published": "2026-11-30T18:00:00+00:00",
+      "category": "Patch e aggiornamenti",
+      "summary": "Rockstar's November 30 GTA 6 update fixes weather that got stuck or changed too fast and an Xbox framerate bug after resuming the game.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Take-Two's DMCA takedown removes Leonida, an unofficial project porting a leaked GTA 6 Xbox build to PC",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-leonida-pc-port-dmca-takedown/",
+      "published": "2026-11-26T17:00:00+00:00",
+      "category": "Mappe e luoghi",
+      "summary": "Take-Two's DMCA notice got GitHub to remove Leonida and thousands of forks, an unofficial project that tried to run a leaked GTA 6 Xbox build on PC.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Justice played the GTA 6 score and Rauw Alejandro brought “Macacoa 2000” to Miami",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-festival-miami-justice-rauw-alejandro/",
+      "published": "2026-11-23T09:05:00+00:00",
+      "category": "Rockstar e annunci",
+      "summary": "Justice brought its GTA 6 score to Mana Wynwood, Rauw Alejandro performed “Macacoa 2000” and fans visited Cluckin’ Bell at Rockstar’s Miami festival.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Rockstar’s printable GTA 6 map and cover poster are available as two full-size downloads",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-printable-cover-and-map/",
+      "published": "2026-11-21T22:01:00+00:00",
+      "category": "Mappe e luoghi",
+      "summary": "Download Rockstar’s official GTA 6 cover poster and Leonida map. Both are 5,775 × 7,900 pixels. See which file to choose for printing or navigation.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "How to change the language and turn on subtitles in GTA 6",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-languages-subtitles-voice/",
+      "published": "2026-11-21T22:00:00+00:00",
+      "category": "News",
+      "summary": "Find the GTA 6 language and subtitle settings on PS5 and Xbox, check which text languages your copy supports and see how to show who is speaking.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA 6 has 55 launch awards, and the 100% trophy is only one of them",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-55-trophies-achievements-completion/",
+      "published": "2026-11-21T21:59:00+00:00",
+      "category": "Veicoli",
+      "summary": "GTA 6 has 55 single-player awards on PS5 and Xbox. See what counts toward the 100% trophy and how vehicle discoveries count before the credits.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA 6 locks its cheat menu behind the credits, and using a code pauses saving",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-cheats-post-story-save-rules/",
+      "published": "2026-11-21T21:58:00+00:00",
+      "category": "News",
+      "summary": "See when GTA 6 cheat codes work on PS5 and Xbox, which challenges count before the credits and how to return to a save that earns trophies.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Rockstar puts GTA 6 day-one retail sales at $3.79 billion",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-first-day-retail-sales/",
+      "published": "2026-11-21T12:40:17+00:00",
+      "category": "Rockstar e annunci",
+      "summary": "Rockstar estimates $3.79 billion in worldwide GTA 6 retail sales through November 19. Take-Two’s filing separately reports 32.5 million pre-release units.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Rockstar confirms Grand Theft Auto VI is now available worldwide on PS5 and Xbox Series X|S",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-now-available-worldwide/",
+      "published": "2026-11-19T15:15:00+00:00",
+      "category": "Veicoli",
+      "summary": "Rockstar's own announcement says GTA 6 is now available worldwide on PS5 and Xbox Series X|S, through the PlayStation Store and Microsoft Store.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "What the first GTA 6 reviewers found in Leonida",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-first-reviews/",
+      "published": "2026-11-19T00:17:14+00:00",
+      "category": "Mappe e luoghi",
+      "summary": "GamesRadar+ and Push Square awarded GTA 6 their highest scores on PS5 Pro. The Guardian focuses on Lucia and Jason in its November 18 review.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA 6 rolls out by region, with a separate start time for Xbox cloud players",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-launch-night-regional-rollout/",
+      "published": "2026-11-19T00:17:14+00:00",
+      "category": "News",
+      "summary": "The US PlayStation Store unlocks GTA 6 at 9 p.m. Pacific on November 18. Xbox cloud streaming starts an hour later. Find your local launch details.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "GTA 6 earns eight Game Awards nominations, including Game of the Year",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-game-awards-2026-nominations/",
+      "published": "2026-11-19T00:15:53+00:00",
+      "category": "News",
+      "summary": "The Game Awards nominated GTA 6 in eight categories, including Game of the Year and Best Performance for Manni L. Perez. The ceremony is December 10.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Xbox says GTA 6 will stream to Xbox One through Xbox Cloud Gaming starting at launch",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-xbox-cloud-gaming-xbox-one/",
+      "published": "2026-11-12T17:00:00+00:00",
+      "category": "News",
+      "summary": "Microsoft confirms GTA 6 streams to Xbox One via Xbox Cloud Gaming from November 19, using Xbox Series S settings; players still have to own the game.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    },
+    {
+      "title": "Take-Two tells investors Rockstar has finished GTA 6, and outlets report the game has gone gold",
+      "source": "GTA6.how",
+      "url": "https://gta6.how/news/gta-6-development-complete-take-two-earnings/",
+      "published": "2026-11-12T16:00:00+00:00",
+      "category": "Rockstar e annunci",
+      "summary": "Take-Two's Strauss Zelnick told investors on November 9, 2026 that Rockstar has finished GTA 6, and several outlets are reporting it as gone gold.",
+      "status": "Fonte indipendente — verifica l'articolo originale"
+    }
+  ]
 }
